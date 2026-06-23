@@ -1,0 +1,21 @@
+[project]
+name = "defense-python-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.5.0",
+    "pillow>=12.2.0",
+    "qrcode>=8.2",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+]
+[too.uv]
+link-mode = "copy"
+
+[tool.uv.workspace]
+members = [
+    "homework",
+    "homework/uv-practice",
+]
